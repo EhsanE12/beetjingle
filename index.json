@@ -1,13 +1,65 @@
 {
-  "name": "Example Jingle Pack",
+  "name": "Beet Jingles",
   "entries": [
     {
-      "game": "Example Game 1",
-      "file": "jingles/example-game-1.mp3"
+      "game": "Castlevania Judgement",
+      "file": "jingles/Castlevania Judgement - intro ost.mp3"
     },
     {
-      "game": "Example Game 2",
-      "file": "jingles/example-game-2.mp3"
+      "game": "Fire Emblem - Path of Radiance",
+      "file": "jingles/Fire Emblem Path of Radiance - With Us!.mp3"
+    },
+    {
+      "game": "Fire Emblem - Radiant Dawn",
+      "file": "jingles/Fire Emblem Radiant Dawn - Stalwarts Unite.mp3"
+    },
+    {
+      "game": "NIKKE",
+      "file": "jingles/NIKKE - Into the Fire.mp3"
+    },
+    {
+      "game": "Pokemon Coloseeum - Friendly Battle",
+      "file": "jingles/Pokemon Coloseeum - Friendly Battle.mp3"
+    },
+    {
+      "game": "Sonic Chronicles - The Dark Brotherhood",
+      "file": "jingles/Sonic Chronicles - Main Theme.mp3"
+    },
+    {
+      "game": "Sonic Rush",
+      "file": "jingles/Sonic Rush - A New Day.mp3"
+    },
+    {
+      "game": "Sonic Rush Adventure",
+      "file": "jingles/Sonic Rush Adventure - A New Venture.mp3"
+    },
+    {
+      "game": "Tales of Destiny DC - Leon Theme",
+      "file": "jingles/Tales of Destiny DC.mp3"
+    },
+    {
+      "game": "Tales of Legendia",
+      "file": "jingles/Tales of Legendia - Tomorrow Will Surely Be Sunny.mp3"
+    },
+    {
+      "game": "Tales of Phantasia X",
+      "file": "jingles/Tales of Phantasia X - Fighting of the Spirit (X ver).mp3"
+    },
+    {
+      "game": "Legend of Zelda, The - Phantom Hourglass",
+      "file": "jingles/The Legend of Zelda Phantom Hourglass - The Great Sea.mp3"
+    },
+    {
+      "game": "Legend of Zelda, The - Spirit Tracks",
+      "file": "jingles/The Legend of Zelda Spirit Tracks - Realm Overworld.mp3"
+    },
+    {
+      "game": "Endfield",
+      "file": "jingles/Arknights Endfield - Give Me Something.mp3"
+    },
+    {
+      "game": "Zenless Zone Zero",
+      "file": "jingles/Zenless Zone Zero - Come Alive.mp3"
     }
   ]
 }
